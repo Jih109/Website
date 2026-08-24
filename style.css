@@ -1,0 +1,128 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  
+  
+  /* ===== BUTTONS ===== */
+  .btn-main {
+    background-color:#10970b;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+  }
+  
+  .btn-main:hover {
+    background-color: #064e16;
+    color: #fff;
+  }
+  
+  /* ===== LOGIN / SIGN UP PAGE ===== */
+  .auth-body {
+    background: linear-gradient(135deg, #10970b, #071b12);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 40px 0;
+  }
+  
+  .auth-card {
+    border: none;
+    border-radius: 15px;
+  }
+  
+  .switch-link {
+    color: #071b12;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .switch-link:hover {
+    text-decoration: underline;
+  }
+  
+  
+  #signup {
+    display: none;
+  }
+  
+  .card-body:has(#signup:target) #signup {
+    display: block;
+  }
+  
+  .card-body:has(#signup:target) #login {
+    display: none;
+  }
+  
+  .card-body:has(#login:target) #login {
+    display: block;
+  }
+  
+  .card-body:has(#login:target) #signup {
+    display: none;
+  }
+
+  
+  /* ===== NAVBAR ===== */
+  .site-navbar {
+    background-color:#071b12;
+  }
+  
+  .site-navbar .navbar-brand {
+    font-weight: bold;
+    font-size: 22px;
+  }
+  
+  .site-navbar .nav-link {
+    color: #fff;
+    margin-left: 8px;
+  }
+  
+  .site-navbar .nav-link:hover {
+    color: #ffe28a;
+  }
+
+  
+
+  /* ===== HOME SECTION ===== */
+  .hero {
+    background: linear-gradient(135deg, #095e1e, #071b12);
+    padding: 120px 0 80px 0;
+  }
+  
+  .hero h1 {
+    font-size: 42px;
+    font-weight: bold;
+  }
+  
+  /* ===== GALLERY CARDS ===== */
+  .gallery-card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s;
+  }
+  
+  .gallery-card:hover {
+    transform: translateY(-6px);
+  }
+
+  img {
+    width: 300px;
+    height: 200px;
+  }
+  
+  
+  /* ===== FOOTER ===== */
+  .site-footer {
+    background-color: #222;
+  }
+  
+  .footer-link {
+    color: #ccc;
+    text-decoration: none;
+  }
+  
+  .footer-link:hover {
+    color: #fff;
+  }
